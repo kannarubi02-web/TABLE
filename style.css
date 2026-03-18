@@ -1,0 +1,29 @@
+body{
+font-family: Arial;
+text-align:center;
+background: linear-gradient(135deg,#89f7fe,#66a6ff);
+}
+
+video{
+width:300px;
+border-radius:10px;
+margin-top:20px;
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:10px;
+background:#333;
+color:white;
+cursor:pointer;
+}
+
+#pauseBtn{
+background:red;
+}
+
+h2,p,h3{
+margin-top:10px;
+}

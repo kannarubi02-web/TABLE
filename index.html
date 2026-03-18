@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Study Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>AI Smart Study Assistant</h1>
+
+<video id="video" autoplay muted></video>
+
+<br><br>
+
+<button onclick="startCamera()">Start Camera</button>
+<button onclick="analyze()">Analyze</button>
+<button id="pauseBtn" onclick="pauseTimer()" disabled>Pause (5 mins)</button>
+
+<br><br>
+
+<h2 id="emotion">Emotion: --</h2>
+<p>Stress Level: <span id="stress">--</span></p>
+<p>Energy Level: <span id="energy">--</span></p>
+<p>Focus Level: <span id="focus">--</span></p>
+
+<h3 id="studyPlan">Timer: --</h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>
